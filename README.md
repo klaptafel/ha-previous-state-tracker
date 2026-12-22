@@ -29,13 +29,16 @@ This integration provides a helper to track the previous state of an entity. Whi
 
 ## Installation
 
+<!-- ha-marketplace:exclude-start -->
 This integration is available via Home Assistant's built-in [Marketplace](https://contributors.home-assistant.io/marketplace/).
 
 [![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=klaptafel&repository=ha-previous-state-tracker&category=integration)
 
 1.  Go to the Marketplace in your Home Assistant.
 2.  Search for "Previous State Tracker" and download it.
-3.  Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
+
+Restart Home Assistant.
 
 ---
 

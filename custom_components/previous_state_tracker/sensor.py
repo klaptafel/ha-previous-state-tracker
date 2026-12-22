@@ -402,4 +402,5 @@ class PreviousStateSensor(SensorEntity, RestoreEntity):
                 "entity_id": self._tracked_entity_id,
                 "name": self.name or self._tracked_entity_id,
             },
+            config_entry_id=self.unique_id,
         )
